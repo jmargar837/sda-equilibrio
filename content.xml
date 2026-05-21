@@ -1,0 +1,605 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260521202026CFJPYZ</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260521202026KBQT1M</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Proyecto SdA: equilibrio</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Julián Martínez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779385154632</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>c1b3ec5b-7020-4f0c-b409-5368bfffbed0</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Presentación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>c1b3ec5b-7020-4f0c-b409-5368bfffbed0</odePageId>
+      <odeBlockId>block-1779385847633-lkzjcxqni</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>c1b3ec5b-7020-4f0c-b409-5368bfffbed0</odePageId>
+          <odeBlockId>block-1779385847633-lkzjcxqni</odeBlockId>
+          <odeIdeviceId>idevice-1779385847631-ij1w2b4ab</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¡BIENVENIDOS AL DESAFÍO DEL EQUILIBRIO!<br />¡Hola a todos y a todas! En esta nueva aventura de Educación Física nos vamos a convertir en auténticos creadores de contenido y expertos en movimiento.</p>
+<p>¿Alguna vez has visto un vídeo de retos en internet y has pensado "yo puedo hacerlo mejor"? ¡Pues ha llegado vuestro momento! Durante las próximas 6 sesiones, vamos a explorar nuestras habilidades de equilibrio (estático, dinámico y con objetos) en el gimnasio. Pero el reto no se queda ahí: por equipos, tendréis que elegir vuestro mejor reto, planificar un guion, grabaros con las tabletas del colegio y editar una Vídeo-Lección profesional para enseñarle vuestro truco al resto de compañeros en Google Classroom.</p>
+<p>¿Cuál es nuestra misión?<br />Vuestra misión final será diseñar, grabar y producir un Videotutorial de un Reto de Equilibrio que sea claro, seguro y divertido.</p>
+<p>El mapa de nuestra aventura<br />Para conseguirlo, viajaremos juntos por 6 paradas (podéis ver la línea temporal completa en el menú lateral) donde aprenderemos a controlar nuestro cuerpo, a usar las tecnologías de forma segura y a respetarnos tanto en el gimnasio como en la red.</p>
+<p>¡Preparad vuestras tabletas y vuestra energía... porque el desafío empieza YA!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779385847631-ij1w2b4ab","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¡BIENVENIDOS AL DESAFÍO DEL EQUILIBRIO!<br />¡Hola a todos y a todas! En esta nueva aventura de Educación Física nos vamos a convertir en auténticos creadores de contenido y expertos en movimiento.</p>\n<p>¿Alguna vez has visto un vídeo de retos en internet y has pensado \"yo puedo hacerlo mejor\"? ¡Pues ha llegado vuestro momento! Durante las próximas 6 sesiones, vamos a explorar nuestras habilidades de equilibrio (estático, dinámico y con objetos) en el gimnasio. Pero el reto no se queda ahí: por equipos, tendréis que elegir vuestro mejor reto, planificar un guion, grabaros con las tabletas del colegio y editar una Vídeo-Lección profesional para enseñarle vuestro truco al resto de compañeros en Google Classroom.</p>\n<p>¿Cuál es nuestra misión?<br />Vuestra misión final será diseñar, grabar y producir un Videotutorial de un Reto de Equilibrio que sea claro, seguro y divertido.</p>\n<p>El mapa de nuestra aventura<br />Para conseguirlo, viajaremos juntos por 6 paradas (podéis ver la línea temporal completa en el menú lateral) donde aprenderemos a controlar nuestro cuerpo, a usar las tecnologías de forma segura y a respetarnos tanto en el gimnasio como en la red.</p>\n<p>¡Preparad vuestras tabletas y vuestra energía... porque el desafío empieza YA!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779385222594-mon6rwdka</odePageId>
+  <odeParentPageId>c1b3ec5b-7020-4f0c-b409-5368bfffbed0</odeParentPageId>
+  <pageName>Protección de Datos</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de Datos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779385222594-mon6rwdka</odePageId>
+      <odeBlockId>block-1779385995537-0sjlg5k1g</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779385222594-mon6rwdka</odePageId>
+          <odeBlockId>block-1779385995537-0sjlg5k1g</odeBlockId>
+          <odeIdeviceId>idevice-1779385995535-em2edydfs</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1779385995535-em2edydfs" title="" href="{{context_path}}/content/resources/Póster  seguridad digital (1)_page-0001.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Póster  seguridad digital (1)_page-0001.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779385995535-em2edydfs","img_0":{"img":"{{context_path}}/content/resources/Póster  seguridad digital (1)_page-0001.jpg","thumbnail":"{{context_path}}/content/resources/Póster  seguridad digital (1)_page-0001.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779385256723-dpfoaz8ap</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>El Reto: Producto Final</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>El Reto: Producto Final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>El Reto: Producto Final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779385256723-dpfoaz8ap</odePageId>
+      <odeBlockId>block-1779386228223-m0rslzrwc</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779385256723-dpfoaz8ap</odePageId>
+          <odeBlockId>block-1779386228223-m0rslzrwc</odeBlockId>
+          <odeIdeviceId>idevice-1779386228220-u5mcnsyvr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¿CÓMO DEBE SER NUESTRO VIDEOTUTORIAL?<br />Vuestro equipo va a convertirse en un canal de expertos en Educación Física. El producto final que debéis subir a Google Classroom es un vídeo corto donde enseñéis a los demás a conseguir vuestro reto de equilibrio.</p>
+<p>Requisitos del vídeo (¡Para que quede de cine!)<br />Duración: Debe durar entre 1 y 2 minutos como máximo. ¡Corto y directo!<br />Formato: Hay que grabar con la tableta tumbada, es decir, en horizontal.<br />Música de fondo: Podéis usar una canción alegre y motivadora, pero obligatoriamente descargada del banco de música libre.</p>
+<p>¿Cómo y dónde se entrega?<br />Cuando el vídeo esté listo, un miembro del equipo se encargará de cambiarle el nombre al archivo y lo subirá a la tarea correspondiente en Google Classroom. ¡No olvidéis darle al botón "Entregar" y cerrar vuestra sesión al terminar!</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779386228220-u5mcnsyvr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¿CÓMO DEBE SER NUESTRO VIDEOTUTORIAL?<br />Vuestro equipo va a convertirse en un canal de expertos en Educación Física. El producto final que debéis subir a Google Classroom es un vídeo corto donde enseñéis a los demás a conseguir vuestro reto de equilibrio.</p>\n<p>Requisitos del vídeo (¡Para que quede de cine!)<br />Duración: Debe durar entre 1 y 2 minutos como máximo. ¡Corto y directo!<br />Formato: Hay que grabar con la tableta tumbada, es decir, en horizontal.<br />Música de fondo: Podéis usar una canción alegre y motivadora, pero obligatoriamente descargada del banco de música libre.</p>\n<p>¿Cómo y dónde se entrega?<br />Cuando el vídeo esté listo, un miembro del equipo se encargará de cambiarle el nombre al archivo y lo subirá a la tarea correspondiente en Google Classroom. ¡No olvidéis darle al botón \"Entregar\" y cerrar vuestra sesión al terminar!</p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779385283805-u2dhiqar7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿Cómo nos organizamos?</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Cómo nos organizamos?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>¿Cómo nos organizamos?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779385283805-u2dhiqar7</odePageId>
+      <odeBlockId>block-1779386424115-xpykwq37t</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779385283805-u2dhiqar7</odePageId>
+          <odeBlockId>block-1779386424115-xpykwq37t</odeBlockId>
+          <odeIdeviceId>idevice-1779386424114-91scxsln1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¡Todo lo que necesitas para tu reto!<br />En este corcho digital interactivo tenéis todos los recursos que usaremos en las próximas sesiones. Podéis pinchar directamente en cada tarjeta para abrirlo:</p>
+<p>Ideas de retos de equilibrio.<br />Tutoriales para grabar con la tableta.<br />Música libre de derechos.<br />La checklist para repasar tu vídeo.</p>
+<p>https://padlet.com/jmargar837/padlet-sda-equilibrio-txlv8dqm6386gj9u</p>
+<p>Orientaciones y Gestión de Aula<br />Esta Situación de Aprendizaje está diseñada para 5.º de Primaria en el área de Educación Física, uniendo el control corporal con la creación de contenido digital.</p>
+<p>Para facilitar la aplicación del proyecto a otros docentes, comparto este Webmix de Symbaloo con todas las herramientas de gestión del aula, evaluación digital y comunicación corporativa centralizadas:</p>
+<p>https://www.symbaloo.com/shared/AAAAAx2OCw0AA41_W3V0wQ==</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779386424114-91scxsln1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¡Todo lo que necesitas para tu reto!<br />En este corcho digital interactivo tenéis todos los recursos que usaremos en las próximas sesiones. Podéis pinchar directamente en cada tarjeta para abrirlo:</p>\n<p>Ideas de retos de equilibrio.<br />Tutoriales para grabar con la tableta.<br />Música libre de derechos.<br />La checklist para repasar tu vídeo.</p>\n<p>https://padlet.com/jmargar837/padlet-sda-equilibrio-txlv8dqm6386gj9u</p>\n<p>Orientaciones y Gestión de Aula<br />Esta Situación de Aprendizaje está diseñada para 5.º de Primaria en el área de Educación Física, uniendo el control corporal con la creación de contenido digital.</p>\n<p>Para facilitar la aplicación del proyecto a otros docentes, comparto este Webmix de Symbaloo con todas las herramientas de gestión del aula, evaluación digital y comunicación corporativa centralizadas:</p>\n<p>https://www.symbaloo.com/shared/AAAAAx2OCw0AA41_W3V0wQ==</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779385289228-oori0so84</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Recursos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779385289228-oori0so84</odePageId>
+      <odeBlockId>block-1779386743173-9lj495o4v</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779385289228-oori0so84</odePageId>
+          <odeBlockId>block-1779386743173-9lj495o4v</odeBlockId>
+          <odeIdeviceId>idevice-1779386743171-0wp0doz9l</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El Proyecto de un "Golpe de Vista"<br />Aquí tenéis nuestra línea temporal para las próximas 6 sesiones. En ella podéis consultar de forma rápida qué tarea nos toca hacer cada día, cómo nos vamos a organizar en clase, qué herramientas usaremos y qué criterios va a evaluar el profe. ¡Sigue la ruta y no te pierdas!</p>
+<p><img src="{{context_path}}/content/resources/Línea temporal_page-0001.jpg" title="Línea temporal" width="1250" height="3125" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779386743171-0wp0doz9l","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El Proyecto de un \"Golpe de Vista\"<br />Aquí tenéis nuestra línea temporal para las próximas 6 sesiones. En ella podéis consultar de forma rápida qué tarea nos toca hacer cada día, cómo nos vamos a organizar en clase, qué herramientas usaremos y qué criterios va a evaluar el profe. ¡Sigue la ruta y no te pierdas!</p>\n<p><img src=\"{{context_path}}/content/resources/Línea temporal_page-0001.jpg\" title=\"Línea temporal\" width=\"1250\" height=\"3125\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779385304059-n5ivni2o6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿Cómo seremos evaluados?</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Cómo seremos evaluados?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>¿Cómo seremos evaluados?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779385304059-n5ivni2o6</odePageId>
+      <odeBlockId>block-1779386928510-u9qa3pyow</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779385304059-n5ivni2o6</odePageId>
+          <odeBlockId>block-1779386928510-u9qa3pyow</odeBlockId>
+          <odeIdeviceId>idevice-1779386928509-3u663x11z</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Tus herramientas de evaluación<br />En este proyecto usaremos dos formas diferentes para saber si hemos alcanzado el éxito. ¡Consúltalas antes de entregar tu trabajo!</p>
+<p>1. Rúbrica del Profesor (Evaluación Final)<br />El profe utilizará esta rúbrica digital directamente en Google Classroom para valorar vuestro videotutorial. ¡Fíjate en lo que necesitas para conseguir el nivel Avanzado/Pro!</p>
+<p><img src="{{context_path}}/content/resources/Rúbrica (1).png" width="1536" height="1086" alt="" /></p>
+<p>Diana de Coevaluación (Entre compañeros)<br />En la última sesión, veréis los vídeos de los demás en el tablón de Classroom y dibujaréis vuestra diana puntuando del 1 (Necesita mejorar) al 3 (¡Excelente!) estos 4 ejes:</p>
+<p><img src="{{context_path}}/content/resources/Diana de coevaluación (1).png" width="1536" height="1086" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779386928509-3u663x11z","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Tus herramientas de evaluación<br />En este proyecto usaremos dos formas diferentes para saber si hemos alcanzado el éxito. ¡Consúltalas antes de entregar tu trabajo!</p>\n<p>1. Rúbrica del Profesor (Evaluación Final)<br />El profe utilizará esta rúbrica digital directamente en Google Classroom para valorar vuestro videotutorial. ¡Fíjate en lo que necesitas para conseguir el nivel Avanzado/Pro!</p>\n<p><img src=\"{{context_path}}/content/resources/Rúbrica (1).png\" width=\"1536\" height=\"1086\" alt=\"\" /></p>\n<p>Diana de Coevaluación (Entre compañeros)<br />En la última sesión, veréis los vídeos de los demás en el tablón de Classroom y dibujaréis vuestra diana puntuando del 1 (Necesita mejorar) al 3 (¡Excelente!) estos 4 ejes:</p>\n<p><img src=\"{{context_path}}/content/resources/Diana de coevaluación (1).png\" width=\"1536\" height=\"1086\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779385314275-p8ph11x1q</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía Didáctica</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía Didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Guía Didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779385314275-p8ph11x1q</odePageId>
+      <odeBlockId>block-1779387390532-twcq9qfsd</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779385314275-p8ph11x1q</odePageId>
+          <odeBlockId>block-1779387390532-twcq9qfsd</odeBlockId>
+          <odeIdeviceId>idevice-1779387390530-mhrkfuhsm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Guía para el Profesorado<br />Nivel: 5.º de Educación Primaria (Área: Educación Física).<br />Competencias específica: 2.<br />Criterio 2.3.a (Control corporal y resolución de problemas motrices): Se trabaja y evalúa específicamente en las Sesiones 2 y 4 (Práctica de circuitos y rodaje del vídeo en el gimnasio).<br />Criterio 2.1.a (Proyectos motores, secuenciación y producciones de calidad): Se trabaja y evalúa a lo largo de todo el proceso en las Sesiones 1, 3, 5 y 6 (Planificación, edición digital, subida a Classroom y coevaluación).<br />Recomendaciones de gestión de aula.<br />Atención a la diversidad: Permite flexibilidad en los grupos. Si un alumno tiene dificultades motrices, puede asumir un rol de mayor peso en la edición, guion o dirección de cámara (ayudante digital).<br />Imprevistos técnicos: Si falla el Wi-Fi o los dispositivos, prioriza el trabajo en papel (diseño del guion técnico) y traslada la subida a Classroom a la siguiente sesión.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779387390530-mhrkfuhsm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Guía para el Profesorado<br />Nivel: 5.º de Educación Primaria (Área: Educación Física).<br />Competencias específica: 2.<br />Criterio 2.3.a (Control corporal y resolución de problemas motrices): Se trabaja y evalúa específicamente en las Sesiones 2 y 4 (Práctica de circuitos y rodaje del vídeo en el gimnasio).<br />Criterio 2.1.a (Proyectos motores, secuenciación y producciones de calidad): Se trabaja y evalúa a lo largo de todo el proceso en las Sesiones 1, 3, 5 y 6 (Planificación, edición digital, subida a Classroom y coevaluación).<br />Recomendaciones de gestión de aula.<br />Atención a la diversidad: Permite flexibilidad en los grupos. Si un alumno tiene dificultades motrices, puede asumir un rol de mayor peso en la edición, guion o dirección de cámara (ayudante digital).<br />Imprevistos técnicos: Si falla el Wi-Fi o los dispositivos, prioriza el trabajo en papel (diseño del guion técnico) y traslada la subida a Classroom a la siguiente sesión.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779385323865-dua5xrvmf</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos y Descarga</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos y Descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Créditos y Descarga</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779385323865-dua5xrvmf</odePageId>
+      <odeBlockId>block-1779387157456-7c8iaf1yk</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779385323865-dua5xrvmf</odePageId>
+          <odeBlockId>block-1779387157456-7c8iaf1yk</odeBlockId>
+          <odeIdeviceId>idevice-1779387157453-0roij9189</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Créditos del Proyecto<br />Autoría: Julián Martínez.<br />Área: Educación Física (5.º de Educación Primaria)<br />Proyecto / SdA: "El Desafío del Equilibrio"<br />Finalidad: Tarea Final de Integración - Curso de Formación en Centro (Competencia Digital Docente).<br />Licencia de Uso<br />Este recurso educativo abierto (REA) se publica bajo una licencia Creative Commons Reconocimiento-NoComercial-Compartir Igual 4.0 Internacional (CC BY-NC-SA 4.0). Eres libre de usarlo, adaptarlo y compartirlo siempre que nombres al autor original y no obtengas beneficio comercial.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779387157453-0roij9189","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Créditos del Proyecto<br />Autoría: Julián Martínez.<br />Área: Educación Física (5.º de Educación Primaria)<br />Proyecto / SdA: \"El Desafío del Equilibrio\"<br />Finalidad: Tarea Final de Integración - Curso de Formación en Centro (Competencia Digital Docente).<br />Licencia de Uso<br />Este recurso educativo abierto (REA) se publica bajo una licencia Creative Commons Reconocimiento-NoComercial-Compartir Igual 4.0 Internacional (CC BY-NC-SA 4.0). Eres libre de usarlo, adaptarlo y compartirlo siempre que nombres al autor original y no obtengas beneficio comercial.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
